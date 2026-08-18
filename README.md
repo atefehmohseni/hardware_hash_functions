@@ -9,7 +9,7 @@ topic and the final paper describing our results.
 Inside src/, there are two subdirectories, one for each approach we
 investigated, logical synthesis and voting theory.  
 
-### Logical Synthesis 
+### Logical Synthesis .
 
 [See the readme here](/src/synthesis/README.md).
 
